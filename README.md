@@ -17,7 +17,7 @@ I'm a recent graduate interested in Data Analytics and Business Intelligence.
 - Global superstore analysis
 - Power BI  Sales Dashboard
 - SQL Data Analysis Practice
--  Excel Hospital Data Analysis Project
+- Excel Hospital Data Analysis Project
 
 ### 🎯 Career Goal
 To become a skilled Data Analyst and build a career in a corporate organization.
