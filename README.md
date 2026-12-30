@@ -13,11 +13,11 @@ I'm a recent graduate interested in Data Analytics and Business Intelligence.
 - Python (Learning)
 
 ### 📊 Projects
+- Olist Brazilian e-commerce analysis
 - Global superstore analysis
-- Excel Sales Dashboard
-- Power BI Sales Analysis Dashboard
+- Power BI  Sales Dashboard
 - SQL Data Analysis Practice
-- Hospital Data Analysis Project
+-  Excel Hospital Data Analysis Project
 
 ### 🎯 Career Goal
 To become a skilled Data Analyst and build a career in a corporate organization.
